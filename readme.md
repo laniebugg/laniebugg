@@ -25,7 +25,7 @@
 </br> I am quite direct/sarcastic & can be mean when it comes to humor, please tell me if it bothers you!
 
 <p align="center">
-▮▮▮ - 𝄞 `☘︎ ⟡─ .﹏﹏ 人 ﹏﹏. ─⟡ ☘︎` ♫ - ▮▮▮
+`,─ ────── ─────────────⟡
 <p align="center">
 <strong>Interests</strong>
 <p align="center">
@@ -42,7 +42,7 @@ I'm quite defined by my interests, and music means a lot to me. Here's some of t
 <strong>OTHER MEDIA</strong> - Sanders Sides and Wings of Fire (Less so nowadays).
 
 <p align="center">
-▮▮▮ - 𝄞 `☘︎ ⟡─ .﹏﹏ 人 ﹏﹏. ─⟡ ☘︎` ♫ - ▮▮▮
+`,─ ────── ─────────────⟡
 <p align="center"> IWC: TF2 fans, TADC fans under 16
 </br> Also jokes about pregnancy and pedophilia are gross dni if you make those
 <p align="center"> <small>I love music that destroys and emotionally devestates me <3</small>
