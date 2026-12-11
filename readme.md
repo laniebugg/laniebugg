@@ -15,7 +15,7 @@
 <p align="center">
 <strong>Lanie</strong>
 </br> Mostly They/Them, but any pronouns are fine. Currently experimenting with gender
-</br> Young adult (18-21), under 14 dni
+</br> Young adult (18-21)
 <p align="center"> A bit socially anxious, and I don't interact w/ ppl a lot, but I still try to be friendly.
 <p align="center"> Do not copy my skins.
 <p align="center"> Please don't spam follow me
@@ -44,7 +44,7 @@ I'm quite defined by my interests, and music means a lot to me. Here's some of t
 <p align="center">
 `,─ ────── ─────────────⟡
 <p align="center"> IWC: TF2 fans, TADC fans under 16
-</br> Also jokes about pregnancy and pedophilia are gross dni if you make those
+</br> Also gross jokes about pregnancy and pedophilia are gross dni if you make those
 <p align="center"> <small>I love music that destroys and emotionally devestates me <3</small>
 <p align="center"> <small>i have a lot of feelings & interests, i feel so incredibly deeply</small>
 <p align="center"> i...guess im a barrel storage micro celebrity? because why does everyone want me and recognize me </3
